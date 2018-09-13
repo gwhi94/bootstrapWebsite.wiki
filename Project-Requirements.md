@@ -20,7 +20,7 @@ I'd like to have a professional web address, either a .com or .org -- you decide
 
 ## Project to-dos
 
-1. Website prototype
+## 1. Website prototype
 You'll need to make a first version of the site that meets all the requirements Jennifer explained above. The website prototype should be in HTML and CSS with Bootstrap. You don't actually need to buy the .com or the .org though; you can simply propose it in your project brief.
 
 The pre-registration page doesn't need to be functional. It should be a simple page with a form that doesn't actually submit data to a real codebase.
